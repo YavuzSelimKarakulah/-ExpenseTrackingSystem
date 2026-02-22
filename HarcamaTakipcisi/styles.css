@@ -1,0 +1,90 @@
+body{
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* kart tasarımı*/
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* başlık tasarımı*/
+.card.header {
+    background: #4e73df !important;
+    padding: 1.5rem;
+    border-bottom: none;            
+}
+
+.card.header h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+/* buton tasarımı*/
+.form-control{
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 1px solid !important;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+    border-color: #4e73df;
+}
+
+.btn-primary {
+    background-color: #4e73df;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #2e59d9;
+    box-shadow: 0 4px 8px rgba(78, 115, 223, 0.2);
+}
+
+/* sonuç listesi*/
+.list-group-item {
+    border: none;
+    border-bottom: 8px;
+    background-color: #f8f9fc;
+    border-radius: 10px !important;
+    font-weight: 500;
+}
+
+.badge {
+    padding: 10px 15px;
+    font-size: 0.9rem;
+}
+
+/*animasyon*/
+#results {
+    animation: fadeInUp 0.6s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

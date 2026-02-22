@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Günlük Harcama Takipcisi</title>
+</head>
+<body>
+    <div class="container">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white text-center">
+                <h2>Günlük Harcama Takipcisi</h2>
+                <p id="current-date" class="mb-0 small"></p>
+            </div>
+            <div class="card-body">
+                <div class="input-section">
+                    <div class="mb-3">
+                        <label for="dayCount" class="form-label">Kaç günlük harcama giriceksiniz?</label>
+                        <input type="number" class="form-control" id="dayCount" min="1" placeholder="Gün sayısını girin">
+                    </div>
+                    <button class="btn btn-primary" onclick="baslat()">Harcama Girişine Başla</button>
+                </div>
+
+                <hr>
+
+                <div id="results" class="mt-4">
+                    <h4 class="text-secondary">Analiz Sonuçları</h4>
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Toplam Harcama: 
+                        <span id="res-toplam" class="badge bg-info rounded-pill">0 TL</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Günlük Ortalama: 
+                        <span id="res-ortalama" class="badge bg-warning text-dark rounded-pill">0 TL</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Durum: 
+                        <span id="res-durum" class="badge rounded-pill">---</span>
+                        </li>
+                    </ul>
+                    <button class="btn btn-outline-secondary w-100 mt-3" onclick="location.reload()">Sıfırla</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
